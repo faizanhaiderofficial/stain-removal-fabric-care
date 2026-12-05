@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://faizanhaiderofficial.github.io/stain-removal-fabric-care/sitemap.xml
